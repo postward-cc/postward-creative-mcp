@@ -157,6 +157,23 @@ entry; its remote URL and auth header schema come from the hosted service's
 owner, not from this repository. Same namespace proof covers it, but it needs
 its own `server.json` and `mcp-publisher publish`.
 
+## Directory phase status (2027-01-01)
+
+| Directory | Action taken | State |
+|---|---|---|
+| Glama (server listing) | Claim flow with the owner's GitHub session; `glama.json` declared in PR #44 | Account connected as `@mvallebr`; maintainer access waits for `glama.json` on the default branch, then Verify/re-sync and edit the profile (description/categories). |
+| Glama Connectors (registry) | None | `cc.postward/creative-mcp` not indexed yet; connector search still returns only `com.postwardapp/postward`. |
+| mcpservers.org | Free submission form | Accepted: "Review within 2 weeks"; registry name, repo URL and public contact (`hello@postward.cc`) supplied. |
+| allMCPservers | Registry lookup | "It isn't listed yet"; the site ingests the Official MCP Registry hourly and saved the contact email. No manual step. |
+| MCP Toplist | None (avoid duplicate) | Existing auto-listing `postward-creative-mcp` (#229808, source `glama_ai`); official identity `cc.postward/creative-mcp` merges by name. Duplicate submission deliberately avoided. |
+| awesome-mcp-servers (punkpeye) | PR opened | https://github.com/punkpeye/awesome-mcp-servers/pull/25880 adds the server under Multimedia Process with the Glama badge; our README carries the required backlink. |
+| LobeHub | Not attempted | Listing exists but shows 0.1.1 "Media Generation". Update needs human-only `lhm login` and `lhm github connect` (the publisher docs forbid automating them), then `lhm plugin init/update` with `lhm.plugin.json`. Owner-gated. |
+| PulseMCP | Blocked | Submission needs an AI catalog URL; `https://postward.cc/.well-known/ai-catalog.json` is 404. Publish the catalog in the website repo, then POST its URL to `https://www.pulsemcp.com/submit` (no account needed). |
+| mcp.so | Not submitted | Free submission is gone; the form offers paid Standard Listing ($69) or Launch Boost ($99) only. Payment/owner decision. |
+| ConnectorCrew | None | Directory is read weekly from public sources; only the postwardapp entry exists today. Ours should appear after the weekly refresh. |
+| Smithery | Skipped | The site announces the MCP Proxy/managed identity shutdown of 2026-10-31. |
+| Hosted Postward MCP | Out of scope | Needs its own `cc.postward/...` server.json with `remotes` and its own publish. |
+
 ## Submission order
 
 ### 1. Review and merge (owner) — gate

@@ -206,6 +206,15 @@ More one-liners to try: *"make a 3-second GIF from clip.mp4 starting at 0:05"*
 
 ---
 
+## Try it on Glama
+
+Browse this server's tools and quality score on
+[Glama](https://glama.ai/mcp/servers/postward-cc/postward-creative-mcp), or test
+it online with [MCP Inspector](https://glama.ai/mcp/inspector) — no install
+needed to list what it can do.
+
+---
+
 ## Every result is portable
 
 Every edit returns:
