@@ -46,6 +46,15 @@ ends — one of its tools (`prepare_for_postward`) even formats your
 file's metadata for that handoff. But that's optional, and nothing in
 this repo nags you about it.
 
+**Name note:** an unrelated read-later app at
+[postwardapp.com](https://postwardapp.com) also uses the name "Postward"
+and publishes its own MCP server for saved articles and notes. It is not
+part of the Postward (postward.cc) ecosystem, is not this server, and is
+not affiliated with this project. "Postward MCP server" listings that
+mention reading, saving or searching articles belong to that app; this
+repository is the local video and image **editor** whose hosted sibling is
+the Postward MCP at [postward.cc](https://postward.cc).
+
 ---
 
 ## Installation

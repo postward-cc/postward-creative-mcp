@@ -28,6 +28,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
   && rm -rf /var/lib/apt/lists/*
 
 FROM media AS runtime
+LABEL io.modelcontextprotocol.server.name="cc.postward/creative-mcp"
 WORKDIR /app
 COPY --from=builder /app/dist/index.cjs ./dist/index.cjs
 # Tools write outputs here — mount a volume for large files.
