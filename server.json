@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cc.postward/creative-mcp",
+  "title": "Postward Creative MCP — Local Video & Image Editing",
+  "description": "Local offline video/image editing by Postward (postward.cc). Edits only, never uploads.",
+  "version": "0.6.1",
+  "websiteUrl": "https://postward.cc",
+  "repository": {
+    "url": "https://github.com/postward-cc/postward-creative-mcp",
+    "source": "github",
+    "id": "1378870400"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@postward-cc/creative-mcp",
+      "version": "0.6.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/postward-cc/creative-mcp:v0.6.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
